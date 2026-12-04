@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#57606a"/>
+    </marker>
+    <style>
+      .box { fill: #f6f8fa; stroke: #57606a; stroke-width: 2; }
+      .pill { fill: #ddf4ff; stroke: #0969da; stroke-width: 2; }
+      .title { font-size: 15px; font-weight: 600; fill: #1f2328; }
+      .desc { font-size: 12.5px; fill: #57606a; }
+      .flow { stroke: #57606a; stroke-width: 2; fill: none; marker-end: url(#arrow); }
+      .note { font-size: 13px; fill: #57606a; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="680" fill="#ffffff"/>
+  <text x="500" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#1f2328">Блок-схема работы программы</text>
+
+  <rect class="pill" x="390" y="52" width="220" height="42" rx="21"/>
+  <text x="500" y="79" text-anchor="middle" class="title">Запуск программы</text>
+
+  <path class="flow" d="M 500 94 L 500 122"/>
+
+  <rect class="box" x="300" y="124" width="400" height="64" rx="10"/>
+  <text x="500" y="151" text-anchor="middle" class="title">Главное меню</text>
+  <text x="500" y="172" text-anchor="middle" class="desc">выбор пункта стрелками ↑ ↓, Enter — подтвердить</text>
+
+  <path class="flow" d="M 300 156 L 140 156 L 140 587"/>
+
+  <path class="flow" d="M 140 259 L 198 259"/>
+  <path class="flow" d="M 140 341 L 198 341"/>
+  <path class="flow" d="M 140 423 L 198 423"/>
+  <path class="flow" d="M 140 505 L 198 505"/>
+  <path class="flow" d="M 140 587 L 198 587"/>
+
+  <rect class="box" x="200" y="228" width="620" height="62" rx="10"/>
+  <text x="222" y="253" class="title">1. Отгадай ответ</text>
+  <text x="222" y="274" class="desc">ввод a и b → вычисление f(a, b) → три попытки угадать значение</text>
+
+  <rect class="box" x="200" y="310" width="620" height="62" rx="10"/>
+  <text x="222" y="335" class="title">2. Об авторе</text>
+  <text x="222" y="356" class="desc">ФИО и группа, вывод картинки, звуковое сопровождение</text>
+
+  <rect class="box" x="200" y="392" width="620" height="62" rx="10"/>
+  <text x="222" y="417" class="title">3. Сортировка массива</text>
+  <text x="222" y="438" class="desc">ввод длины → генерация массива → гномья и перемешиванием → сравнение времени</text>
+
+  <rect class="box" x="200" y="474" width="620" height="62" rx="10"/>
+  <text x="222" y="499" class="title">4. Игра (шахматы)</text>
+  <text x="222" y="520" class="desc">доска 8×8, ход вида e2 e4, проверка правил → шах, мат, пат</text>
+
+  <rect class="box" x="200" y="556" width="620" height="62" rx="10"/>
+  <text x="222" y="581" class="title">5. Выход</text>
+  <text x="222" y="602" class="desc">подтверждение «д» / «н» → завершение программы</text>
+
+  <path d="M 820 259 L 900 259 L 900 587" stroke="#afb8c1" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+  <path d="M 900 587 L 822 587" stroke="#afb8c1" stroke-width="2" stroke-dasharray="6 5" fill="none" marker-end="url(#arrow)"/>
+  <text x="910" y="420" class="note" transform="rotate(90 910 420)" text-anchor="middle">возврат в меню</text>
+
+  <text x="500" y="656" text-anchor="middle" class="note">После пунктов 1–4 управление возвращается в главное меню, пункт 5 завершает работу</text>
+</svg>
