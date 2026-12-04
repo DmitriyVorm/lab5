@@ -11,9 +11,9 @@
 
 ## Запуск
 
-```bash
-dotnet run
+
+Запуск: `dotnet run`
+
 ## Схема
 
-![Блок-схема работы программы](schema.svg)
-<img width="1227" height="1162" alt="image" src="https://github.com/user-attachments/assets/c59531d9-75b4-4975-b940-006b3a6a7148" />
+[Блок-схема работы программы](schema.svg)
